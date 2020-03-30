@@ -7,7 +7,6 @@
 
 ### 3. Create and Search Restaurants
 * Users may search restaurants by name or by location
-* Search returns a list of restaurants matching tags
 
 ### 4. Make Reservations
 * Users may book and edit reservations (Date, Time and Party size)
