@@ -89,3 +89,5 @@
 * index on `user_id`
 * index on `rest_id`
 * belongs_to `user`
+
+[Back to Main Page](https://github.com/danjlee/Davant/wiki)
