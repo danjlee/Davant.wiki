@@ -6,7 +6,9 @@
 * Users may not make reservations or write reviews, if not logged in
 
 ### 3. Create and Search Restaurants
-* Users may search restaurants by name or by location
+* Users may search restaurants by name, location, or cuisine
+* Search returns a list of restaurants
+* Users may be directed to the restaurants show page
 
 ### 4. Make Reservations
 * Users may book and edit reservations (Date, Time and Party size)
