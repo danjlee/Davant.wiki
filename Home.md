@@ -1,6 +1,7 @@
-Welcome to the Davant wiki!
+Welcome to the D'avant wiki!
 
 
-# Davant Design Documents
+# D'avant Design Documents
+
 * [MVP List](https://github.com/danjlee/Davant/wiki/MVP-List)
 * [Schema](https://github.com/danjlee/Davant/wiki/Database-Schema)
