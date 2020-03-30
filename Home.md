@@ -1,1 +1,1 @@
-Welcome to the OpenTable-clone wiki!
+Welcome to the Davant wiki!
