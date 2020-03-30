@@ -1,8 +1,8 @@
-Welcome to the Davant wiki!
+Welcome to the D'avant wiki!
 
 
-# Davant Design Documents
-[What Davant will look like](https://www.opentable.com/)
+# D'avant Design Documents
+[What D'avant will look like](https://www.opentable.com/)
 
 * [MVP List](https://github.com/danjlee/Davant/wiki/1.-MVP-List)
 * [Schema](https://github.com/danjlee/Davant/wiki/2.-Database-Schema)
