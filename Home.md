@@ -2,7 +2,7 @@ Welcome to the D'avant wiki!
 
 
 # D'avant Design Documents
-[What D'avant will look like](https://www.opentable.com/)
+[D'avant Live](https://i.pinimg.com/originals/1c/a8/3c/1ca83cb11bcaa1c55e9cc2207639282a.jpg)
 
 * [MVP List](https://github.com/danjlee/Davant/wiki/1.-MVP-List)
 * [Schema](https://github.com/danjlee/Davant/wiki/2.-Database-Schema)
