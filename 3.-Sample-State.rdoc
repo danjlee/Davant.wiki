@@ -3,23 +3,23 @@
     users: {
       1: {
         id: 1,
-        email: 'daniel_boulud@gmail.com',
         fname: 'Daniel',
         lname: 'Boulud',
+        email: 'daniel_boulud@gmail.com',
         location: 'New York'
       },
       2: {
         id: 2,
-        email: 'david_chang@gmail.com',
         fname: 'David',
         lname: 'Chang',
+        email: 'david_chang@gmail.com',
         location: 'New York'
       },
       3: {
         id: 3,
-        email: 'masaharu_morimoto@gmail.com',
         fname: 'Masaharu',
         lname: 'Morimoto',
+        email: 'masaharu_morimoto@gmail.com',
         location: 'New York'
       }
     },
@@ -43,8 +43,28 @@
       }
     },
     reservations: {
+      1: {
+        id: 1,
+        userId: 3,
+        restId: 1,
+        time: '20:00:00',
+        date: '09/22/2020'
+        partySize: 6,
+        occasion: 'birthday',
+        phoneNumber: '123-456-7890'
+      }
     },
     reviews: { 
+      1: {
+        id: 1,
+        authorId: 3,
+        restId: 1,
+        overall: 4,
+        food: 5,
+        ambience: 5,
+        service: 2,
+        body: 'It's my restaurant, food is perfect!  However, I might have to fire some waiters...'
+      }
     },
 
    },
