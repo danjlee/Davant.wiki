@@ -1,0 +1,65 @@
+ {
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        email: 'daniel_boulud@gmail.com',
+        fname: 'Daniel',
+        lname: 'Boulud',
+        location: 'New York'
+      },
+      2: {
+        id: 2,
+        email: 'david_chang@gmail.com',
+        fname: 'David',
+        lname: 'Chang',
+        location: 'New York'
+      },
+      3: {
+        id: 3,
+        email: 'masaharu_morimoto@gmail.com',
+        fname: 'Masaharu',
+        lname: 'Morimoto',
+        location: 'New York'
+      }
+    },
+    restaurants: {
+      1: {
+        id: 1,
+        name: 'Morimoto New York',
+        address: '88 10th Avenue, New York, NY 10011',
+        location: 'New York'
+        phoneNumber: '212-989-8883',
+        cuisine: 'Japanese',
+        menu: 'https://morimotonyc.com/menus/sushi/',
+        hours: 'LUNCH Monday - Friday 11:30AM - 2:30PM, DINNER Monday - Wednesday 5:30PM-10:00PM, Thursday 5:30PM- 
+        11:00PM, Friday & Saturday 5:00PM-11:30PM, Sunday 5:00PM-10:00PM',
+        dressCode: 'business casual',
+        execChef: 'Masaharu Morimoto',
+        description: 'Masaharu Morimoto’s serene oasis sets an ambitious standard for modern Japanese cooking. The 
+        world-renowned chef showcases his exhilarating interpretations in a breathtaking space built as a respite 
+        from non-stop New York City.',
+        favorited: false
+      }
+    },
+    reservations: {
+    },
+    reviews: { 
+    },
+
+   },
+
+   ui: {
+   loading: true/false
+   },
+
+   errors: {
+   session: ["Your email and password don't match. Please try again."]
+   },
+
+   session: {
+   id: 1
+   }
+ }
+
+[Back to Main Page](https://github.com/danjlee/Davant/wiki)
