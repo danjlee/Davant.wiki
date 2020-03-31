@@ -61,5 +61,3 @@
    id: 1
    }
  }
-
-[Back to Main Page](https://github.com/danjlee/Davant/wiki)
