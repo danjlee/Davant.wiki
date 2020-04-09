@@ -2,7 +2,7 @@ Welcome to the D'avant wiki!
 
 
 # D'avant Design Documents
-[D'avant Live](https://tinyurl.com/usaxh27)
+[D'avant Live](https://davant.herokuapp.com/)
 
 * [MVP List](https://github.com/danjlee/Davant/wiki/1.-MVP-List)
 * [Schema](https://github.com/danjlee/Davant/wiki/2.-Database-Schema)
